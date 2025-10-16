@@ -9,4 +9,4 @@ venv/
 .ipynb_checkpoints
 
 # Data files (often too large for GitHub)
-# *.csv
+*.csv
